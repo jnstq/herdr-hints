@@ -1,0 +1,2 @@
+{ "place": "none", "title": "Hints", "overlay": { "kind": "popup", "at": "top", "offset": 40, "width": 820, "height": 0.8 },
+  "palette": [{ "title": "Open path or link on screen", "command": "mod.open", "args": { "name": "hints" }, "words": "file folder url copy" }] }
