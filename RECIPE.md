@@ -4,6 +4,8 @@ Press one key and every path and link on the focused terminal's screen is listed
 
 ![Hints](preview.png)
 
+To install the finished mod instead of building it, see [Install](https://github.com/jnstq/herdr-hints#install).
+
 ## What you see
 
 A popup at the top of the window, 820px wide and at most 80% of its height, 40px from the top edge, on the theme's `popover` color with 14px padding.
